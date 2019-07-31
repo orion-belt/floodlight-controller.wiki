@@ -1,7 +1,9 @@
 Welcome to the floodlight-charm wiki!
 
 #### install Juju
-```snap install juju classic```
+```
+snap install juju classic
+```
 
 #### Set up lxd
 Before using juju with lxd, you should firstly configure it (please refer to [https://docs.jujucharms.com](https://docs.jujucharms.com) for more details):
@@ -26,10 +28,12 @@ Would you like LXD to be available over the network? (yes/no) [default=no]:
 Would you like stale cached images to be updated automatically? (yes/no) [default=yes] 
 Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]:
 ```
+
 ```
 sudo adduser $USER lxd
 newgrp lxd
 ```
 #### Set up Juju controller
 ```
-juju bootstrap localhost localhost```
+juju bootstrap localhost localhost
+```
