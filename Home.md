@@ -5,7 +5,7 @@ Welcome to the floodlight-charm wiki!
 
 #### Set up juju lxd controller
 Before using juju with lxd, you should firstly configure it (please refer to [https://docs.jujucharms.com](https://docs.jujucharms.com) for more details):
-```bash
+```
 sudo lxd init 
 ```
 Here is an example of the configuration:
