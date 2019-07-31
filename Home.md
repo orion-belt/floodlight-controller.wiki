@@ -1,9 +1,9 @@
 Welcome to the floodlight-charm wiki!
 
-#### Set up Juju
+#### install Juju
 ```snap install juju classic```
 
-#### Set up juju lxd controller
+#### Set up lxd
 Before using juju with lxd, you should firstly configure it (please refer to [https://docs.jujucharms.com](https://docs.jujucharms.com) for more details):
 ```
 sudo lxd init 
@@ -30,6 +30,6 @@ Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]:
 sudo adduser $USER lxd
 newgrp lxd
 ```
-#### Bootstrap juju controller
+#### Set up Juju controller
 ```
 juju bootstrap localhost localhost```
