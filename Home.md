@@ -45,7 +45,7 @@ juju deploy ./floodlight-charm
 ```
 On successful build, you can following status on juju console
 
-````
+```
 ubuntu@ubuntu:~$ juju status --relations --color
 Model    Controller  Cloud/Region         Version  SLA          Timestamp
 default  localhost   localhost/localhost  2.6.5    unsupported  17:54:49+08:00
