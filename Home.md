@@ -2,7 +2,7 @@ Welcome to the floodlight-charm wiki!
 
 #### Install Juju
 ```
-snap install juju classic
+snap install juju --classic
 ```
 
 #### Set up lxd
